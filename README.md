@@ -14,8 +14,8 @@ The code is derived from the [ORTHOSCOPE web version](https://github.com/jun-ino
 
 **23 December 2026 — Adding gene models is now easier with two web tools.**
 
-- [NCBI Gene Model Finder](https://oedna.opensci.aori.u-tokyo.ac.jp/gene-models/en/) finds assemblies with published gene annotations by scientific name or NCBI TaxID.
-- [Gene Model Builder](https://oedna.opensci.aori.u-tokyo.ac.jp/gene-models/build/?lang=en) accepts up to five versioned GCA/GCF assembly accessions and prepares paired amino-acid and CDS files for ORTHOSCOPE*. It selects the longest protein per gene and its corresponding CDS from existing annotations, checks and repairs their correspondence, and provides a downloadable ZIP with database files, TaxonSampling rows, and diagnostic reports.
+- [NCBI Gene Model Finder](https://oedna.opensci.aori.u-tokyo.ac.jp/gene-models/en/): Find published gene models by taxon.
+- [Gene Model Builder](https://oedna.opensci.aori.u-tokyo.ac.jp/gene-models/build/?lang=en): Prepare amino-acid and CDS files for ORTHOSCOPE* from up to five GCA/GCF accessions.
 
 See [Preparing gene models](https://fish-evol.org/orthoscope_star_instruction/#gene-model-preparation) for the search, preparation, and database setup steps.
 
